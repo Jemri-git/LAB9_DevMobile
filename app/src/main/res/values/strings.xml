@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Students</string>
+    <string name="nom_label">Nom :</string>
+    <string name="prenom_label">Prénom :</string>
+    <string name="ville_label">Ville :</string>
+    <string name="sexe_label">Sexe :</string>
+    <string name="homme">Homme</string>
+    <string name="femme">Femme</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="hint_nom">Entrez le nom</string>
+    <string name="hint_prenom">Entrez le prénom</string>
+
+    <string-array name="villes">
+        <item>Marrakech</item>
+        <item>Casablanca</item>
+        <item>Rabat</item>
+        <item>Agadir</item>
+    </string-array>
+    <string name="ajouter_etudiant">Ajouter un étudiant</string>
+</resources>
